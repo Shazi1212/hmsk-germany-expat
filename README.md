@@ -4,6 +4,8 @@ Moving to Germany for work means three things at once: checking whether the job 
 
 **Use it free:** https://hmsk.life/tools/germany-expat/
 
+[![Germany Expat Toolkit: screenshot](https://hmsk.life/assets/images/tools/germany-expat.png)](https://hmsk.life/tools/germany-expat/)
+
 ## What it does
 
 - **EU Blue Card salary check.** Enter your gross salary (per year or per month), your qualification and the job. It compares against the 2026 minimums of § 18g AufenthG (€50,700, or €45,934.20 for shortage occupations, new graduates and IT specialists without a degree), says whether the Federal Employment Agency has to approve, and lists the alternatives (skilled worker visa, Chancenkarte, the 45+ rule).
